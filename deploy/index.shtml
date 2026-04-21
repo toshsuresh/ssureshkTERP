@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Santosh Sureshkumar Deployment Page</title>
+    <meta charset="utf-8">
+</head>
+
+<body>
+    <h1>Page for Deployment on Render</h1>
+    <ul>
+        <li>Name: Santosh Sureshkumar</li>
+        <li>GitHub Location: <a
+                href="https://github.com/toshsuresh/ssureshkTERP">https://github.com/toshsuresh/ssureshkTERP</a></li>
+        <li>Render Location: <a href="https://ssureshkterp.onrender.com/">https://ssureshkterp.onrender.com/</a></li>
+        <li>Clearing Database Movies: <a
+                href="https://ssureshkterp.onrender.com/clearCollection">https://ssureshkterp.onrender.com/clearCollection</a>
+        </li>
+        <li>Inserting Movies: <a
+                href="https://ssureshkterp.onrender.com/insertMovies">https://ssureshkterp.onrender.com/insertMovies</a>
+        </li>
+        <li>List Movies: <a
+                href="https://ssureshkterp.onrender.com/listMovies">https://ssureshkterp.onrender.com/listMovies</a>
+        </li>
+    </ul>
+</body>
+
+</html>
